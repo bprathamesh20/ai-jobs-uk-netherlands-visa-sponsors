@@ -1,6 +1,6 @@
 # AI jobs in the UK & Netherlands at visa sponsors
 
-![Updated](https://img.shields.io/badge/updated-2026--12--12-2f7d5b) ![Roles](https://img.shields.io/badge/open_roles-448-2f7d5b) ![New this week](https://img.shields.io/badge/new_this_week-28-c2410c)
+![Updated](https://img.shields.io/badge/updated-2026--12--13-2f7d5b) ![Roles](https://img.shields.io/badge/open_roles-448-2f7d5b) ![New this week](https://img.shields.io/badge/new_this_week-27-c2410c)
 
 **448 open AI, ML and data roles at 87 employers**, updated every day. Every employer here is on an official visa-sponsor register: the UK Home Office [register of licensed sponsors](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) or the Dutch IND [public register of recognised sponsors](https://ind.nl/en/public-register-recognised-sponsors). Postings that say the company can't sponsor are left out.
 
@@ -150,7 +150,7 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Anthropic** | [Applied AI Architect, Beneficial Deployments (Global Education)](https://aiexpatjobs.com/jobs/d2c3191ba8ee/) | London | £165k–£190k | 🆕 🛂 | 7 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5502942008) |
 | **PhysicsX** | [Machine Learning Engineer](https://aiexpatjobs.com/jobs/4630f5e4b6be/) | London |  | 🆕 | 7 Dec | [Apply ↗](https://job-boards.eu.greenhouse.io/physicsx/jobs/4644840101) |
 | **Relation Therapeutics** | [Research Engineer](https://aiexpatjobs.com/jobs/23e279b01c6f/) | London |  | 🆕 | 7 Dec | [Apply ↗](https://jobs.ashbyhq.com/relationrx/b874ac39-cfa5-4d07-b6b2-64a0da74c2d3) |
-| **Relation Therapeutics** | [Senior Machine Learning Scientist, Reasoning Systems (Drug Discovery)](https://aiexpatjobs.com/jobs/f5d56df0c2cd/) | London |  | 🆕 | 5 Dec | [Apply ↗](https://jobs.ashbyhq.com/relationrx/c1f07127-5111-4dc8-a006-7378ef851497) |
+| **Relation Therapeutics** | [Senior Machine Learning Scientist, Reasoning Systems (Drug Discovery)](https://aiexpatjobs.com/jobs/f5d56df0c2cd/) | London |  |  | 5 Dec | [Apply ↗](https://jobs.ashbyhq.com/relationrx/c1f07127-5111-4dc8-a006-7378ef851497) |
 | **Anthropic** | [Applied AI Architect, Industries](https://aiexpatjobs.com/jobs/ce140b425010/) | London | £165k–£190k | 🛂 | 4 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5502013008) |
 | **ASOS** | [Applied Scientist (Machine Learning)](https://aiexpatjobs.com/jobs/62e575bf48d1/) | London |  |  | 4 Dec | [Apply ↗](https://jobs.smartrecruiters.com/asos/744000165280129) |
 | **ASOS** | [Machine Learning Scientist](https://aiexpatjobs.com/jobs/faa6a7f4f059/) | London |  |  | 4 Dec | [Apply ↗](https://jobs.smartrecruiters.com/asos/744000165278904) |
@@ -647,7 +647,7 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 1. Every morning, roles are read from about 150 AI employers' own job boards (Greenhouse, Ashby, Lever and others). Only AI, ML, forward-deployed and data roles in the UK and the Netherlands are kept.
 2. Each employer is matched to the UK and Dutch sponsor registers by its legal entity name. Matches are reviewed by hand, because brand names rarely match legal names.
 3. An AI model reads each posting for stated pay and for sponsorship and relocation mentions. A role is left out for saying it can't sponsor only when that sentence is found in the posting. These notes can still be wrong, so always check the posting.
-4. A GitHub Action rebuilds this README from [aiexpatjobs.com/data/jobs.json](https://aiexpatjobs.com/data/jobs.json) every day. This version is from 12 December 2026.
+4. A GitHub Action rebuilds this README from [aiexpatjobs.com/data/jobs.json](https://aiexpatjobs.com/data/jobs.json) every day. This version is from 13 December 2026.
 
 Big employers on Workday or their own careers sites (for example Booking.com and ASML) aren't covered yet.
 
