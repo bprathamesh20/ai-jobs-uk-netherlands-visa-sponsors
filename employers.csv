@@ -1,13 +1,13 @@
 employer,countries,uk_register_entity,nl_register_entity,open_ai_roles,postings_mentioning_visa_sponsorship,postings_mentioning_relocation,postings_saying_no_sponsorship,stated_pay_uk,stated_pay_nl,employer_page,as_of
-Amazon,UK NL,Amazon UK Services Ltd,Amazon Development Center (Netherlands) B.V.,45,0,1,0,,,https://aiexpatjobs.com/employers/amazon/,2026-12-16
+Amazon,UK NL,Amazon UK Services Ltd,Amazon Development Center (Netherlands) B.V.,44,0,1,0,,,https://aiexpatjobs.com/employers/amazon/,2026-12-16
 Mistral AI,UK NL,Mistral AI UK Limited,Mistral AI NL B.V.,45,1,18,0,,,https://aiexpatjobs.com/employers/mistral-ai/,2026-12-16
 Faculty,UK,Faculty Science Limited,,40,0,0,0,,,https://aiexpatjobs.com/employers/faculty/,2026-12-16
 Databricks,UK NL,Databricks UK Limited,Databricks,20,0,0,0,,,https://aiexpatjobs.com/employers/databricks/,2026-12-16
-Anthropic,UK,Anthropic Limited,,17,22,0,1,£150k–£640k,,https://aiexpatjobs.com/employers/anthropic/,2026-12-16
 OpenAI,UK,OpenAI UK Ltd,,16,0,16,0,,,https://aiexpatjobs.com/employers/openai/,2026-12-16
-Palantir,UK,Palantir Technologies UK Limited,,13,0,1,0,,,https://aiexpatjobs.com/employers/palantir/,2026-12-16
-Wayve,UK,Wayve Technologies Ltd,,14,6,11,0,,,https://aiexpatjobs.com/employers/wayve/,2026-12-16
+Anthropic,UK,Anthropic Limited,,16,21,0,1,£150k–£640k,,https://aiexpatjobs.com/employers/anthropic/,2026-12-16
 ASOS,UK,ASOS.com,,13,0,0,0,,,https://aiexpatjobs.com/employers/asos/,2026-12-16
+Palantir,UK,Palantir Technologies UK Limited,,12,0,1,0,,,https://aiexpatjobs.com/employers/palantir/,2026-12-16
+Wayve,UK,Wayve Technologies Ltd,,12,4,9,0,,,https://aiexpatjobs.com/employers/wayve/,2026-12-16
 Deliveroo,UK,Roofoods Ltd t/a Deliveroo,,11,0,0,0,,,https://aiexpatjobs.com/employers/deliveroo/,2026-12-16
 Nebius,UK NL,Nebius UK Ltd,Nebius B.V.,11,0,0,0,,,https://aiexpatjobs.com/employers/nebius/,2026-12-16
 Intercom,UK,Intercom Software UK Limited,,7,0,0,0,,,https://aiexpatjobs.com/employers/intercom/,2026-12-16
@@ -20,6 +20,7 @@ Cohere,UK,Cohere UK Ltd,,6,0,0,0,,,https://aiexpatjobs.com/employers/cohere/,202
 Hudson River Trading,UK,Hudson River Trading Europe Ltd.,,6,0,0,0,,,https://aiexpatjobs.com/employers/hudson-river-trading/,2026-12-16
 Prosus,NL,,Prosus N.V.,6,0,3,0,,,https://aiexpatjobs.com/employers/prosus/,2026-12-16
 Qube Research & Technologies,UK,Qube Research & Technologies Limited,,6,0,0,0,,,https://aiexpatjobs.com/employers/qube-research-and-technologies/,2026-12-16
+Kong,UK,Kong International (UK) Limited,,4,0,0,0,,,https://aiexpatjobs.com/employers/kong/,2026-12-16
 Lovable,UK,Lovable Labs UK Limited,,5,0,0,0,,,https://aiexpatjobs.com/employers/lovable/,2026-12-16
 PhysicsX,UK,PhysicsX Limited,,5,0,0,0,,,https://aiexpatjobs.com/employers/physicsx/,2026-12-16
 TomTom,NL,,TomTom International B.V.,5,0,0,0,,,https://aiexpatjobs.com/employers/tomtom/,2026-12-16
@@ -29,16 +30,16 @@ Applied Intuition,UK,Applied Intuition UK Ltd,,2,0,0,0,£100k–£160k,,https://
 Axelera AI,UK NL,Axelera AI UK,AXELERA AI B.V.,4,0,3,0,,,https://aiexpatjobs.com/employers/axelera-ai/,2026-12-16
 ElevenLabs,UK,Eleven Labs Ltd,,4,0,0,0,,,https://aiexpatjobs.com/employers/elevenlabs/,2026-12-16
 Encord,UK,Cord Technologies Limited,,4,0,0,0,,,https://aiexpatjobs.com/employers/encord/,2026-12-16
-Kong,UK,Kong International (UK) Limited,,3,0,0,0,,,https://aiexpatjobs.com/employers/kong/,2026-12-16
 Multiverse,UK,Multiverse Group Limited,,4,0,0,0,,,https://aiexpatjobs.com/employers/multiverse/,2026-12-16
 Relation Therapeutics,UK,Relation Therapeutics Limited,,4,0,0,0,,,https://aiexpatjobs.com/employers/relation-therapeutics/,2026-12-16
 Scale AI,UK,Scale AI Limited,,4,0,0,1,,,https://aiexpatjobs.com/employers/scale-ai/,2026-12-16
 Wise,UK,Wise Payments Limited,,4,0,1,0,£145k–£182k,,https://aiexpatjobs.com/employers/wise/,2026-12-16
+Adyen,NL,,Adyen Netherlands B.V.,3,0,0,0,,,https://aiexpatjobs.com/employers/adyen/,2026-12-16
 Conduct,UK,Conduct AI Ltd,,3,3,0,0,£50k–£55k,,https://aiexpatjobs.com/employers/conduct/,2026-12-16
 CuspAI,UK,Cusp AI Limited,,2,0,0,0,,,https://aiexpatjobs.com/employers/cuspai/,2026-12-16
 Graphcore,UK,Graphcore Limited,,3,0,0,16,,,https://aiexpatjobs.com/employers/graphcore/,2026-12-16
 NICE,UK,Nice UK Ltd,,1,0,0,0,,,https://aiexpatjobs.com/employers/nice/,2026-12-16
-Adyen,NL,,Adyen Netherlands B.V.,2,0,0,0,,,https://aiexpatjobs.com/employers/adyen/,2026-12-16
+Reddit,UK NL,Reddit UK Ltd,Reddit Netherlands B.V.,3,0,0,0,,,https://aiexpatjobs.com/employers/reddit/,2026-12-16
 BeyondMath,UK,BeyondMath Ltd,,2,0,0,0,,,https://aiexpatjobs.com/employers/beyondmath/,2026-12-16
 Callosum,UK,Callosum Ltd,,2,2,2,0,,,https://aiexpatjobs.com/employers/callosum/,2026-12-16
 Coder,UK,Coder Technologies Inc,,2,0,0,0,£120k–£227k,,https://aiexpatjobs.com/employers/coder/,2026-12-16
@@ -50,8 +51,8 @@ Meticulous,UK,Meticulous Ai Limited,,2,0,0,0,£80k–£300k,,https://aiexpatjobs
 Mind Foundry,UK,Mind Foundry Limited,,2,0,0,0,,,https://aiexpatjobs.com/employers/mind-foundry/,2026-12-16
 Monumental,NL,,Monumental Works B.V.,2,0,0,0,,,https://aiexpatjobs.com/employers/monumental/,2026-12-16
 Nevis,UK,NEVIS WEALTH TECHNOLOGY LTD,,2,0,0,0,,,https://aiexpatjobs.com/employers/nevis/,2026-12-16
+Paddle,UK,Paddle.com Market Limited,,2,0,0,0,,,https://aiexpatjobs.com/employers/paddle/,2026-12-16
 Plumerai,UK NL,Plumerai Limited,Plumerai B.V.,2,2,2,0,,,https://aiexpatjobs.com/employers/plumerai/,2026-12-16
-Reddit,UK NL,Reddit UK Ltd,Reddit Netherlands B.V.,2,0,0,0,,,https://aiexpatjobs.com/employers/reddit/,2026-12-16
 Sayari,UK,Sayari Labs Limited,,2,0,0,0,£100k–£110k,,https://aiexpatjobs.com/employers/sayari/,2026-12-16
 Speechmatics,UK,CANTAB RESEARCH LIMITED,,2,0,0,0,,,https://aiexpatjobs.com/employers/speechmatics/,2026-12-16
 Writer,UK,Writer UK HQ Limited,,2,0,0,0,,,https://aiexpatjobs.com/employers/writer/,2026-12-16
@@ -70,7 +71,6 @@ Granola,UK,Granola Labs,,1,0,1,0,£100k–£130k,,https://aiexpatjobs.com/employ
 Legora,UK,Judilica UK Ltd t/a Legora,,1,0,0,0,,,https://aiexpatjobs.com/employers/legora/,2026-12-16
 Neuphonic,UK,Neuphonic Limited,,1,0,0,0,,,https://aiexpatjobs.com/employers/neuphonic/,2026-12-16
 Owkin,UK,Owkin UK Ltd,,1,0,0,0,,,https://aiexpatjobs.com/employers/owkin/,2026-12-16
-Paddle,UK,Paddle.com Market Limited,,1,0,0,0,,,https://aiexpatjobs.com/employers/paddle/,2026-12-16
 PolyAI,UK,PolyAI Limited,,1,0,0,0,,,https://aiexpatjobs.com/employers/polyai/,2026-12-16
 Prolific,UK,Prolific Academic Ltd,,1,0,0,0,,,https://aiexpatjobs.com/employers/prolific/,2026-12-16
 Quantexa,UK,Quantexa Ltd,,1,0,0,0,,,https://aiexpatjobs.com/employers/quantexa/,2026-12-16
