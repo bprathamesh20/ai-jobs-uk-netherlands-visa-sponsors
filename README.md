@@ -1,8 +1,8 @@
 # AI jobs in the UK & Netherlands at visa sponsors
 
-![Updated](https://img.shields.io/badge/updated-2026--12--14-2f7d5b) ![Roles](https://img.shields.io/badge/open_roles-448-2f7d5b) ![New this week](https://img.shields.io/badge/new_this_week-27-c2410c)
+![Updated](https://img.shields.io/badge/updated-2026--12--15-2f7d5b) ![Roles](https://img.shields.io/badge/open_roles-442-2f7d5b) ![New this week](https://img.shields.io/badge/new_this_week-25-c2410c)
 
-**448 open AI, ML and data roles at 87 employers**, updated every day. Every employer here is on an official visa-sponsor register: the UK Home Office [register of licensed sponsors](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) or the Dutch IND [public register of recognised sponsors](https://ind.nl/en/public-register-recognised-sponsors). Postings that say the company can't sponsor are left out.
+**442 open AI, ML and data roles at 83 employers**, updated every day. Every employer here is on an official visa-sponsor register: the UK Home Office [register of licensed sponsors](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) or the Dutch IND [public register of recognised sponsors](https://ind.nl/en/public-register-recognised-sponsors). Postings that say the company can't sponsor are left out.
 
 Search, filter by city and role, and get a free weekly email of new roles at **[aiexpatjobs.com](https://aiexpatjobs.com)**.
 
@@ -13,14 +13,14 @@ Search, filter by city and role, and get a free weekly email of new roles at **[
 
 ## Contents
 
-- [Which AI companies sponsor visas in the UK and the Netherlands?](#which-ai-companies-sponsor-visas-in-the-uk-and-the-netherlands) (87 companies)
-- [United Kingdom](#-united-kingdom) (406)
-  - [AI & ML engineering](#ai--ml-engineering-uk) (271)
-  - [Forward-deployed engineering](#forward-deployed-engineering-uk) (87)
+- [Which AI companies sponsor visas in the UK and the Netherlands?](#which-ai-companies-sponsor-visas-in-the-uk-and-the-netherlands) (83 companies)
+- [United Kingdom](#-united-kingdom) (401)
+  - [AI & ML engineering](#ai--ml-engineering-uk) (266)
+  - [Forward-deployed engineering](#forward-deployed-engineering-uk) (89)
   - [AI research](#ai-research-uk) (7)
-  - [Data science](#data-science-uk) (41)
-- [Netherlands](#-netherlands) (69)
-  - [AI & ML engineering](#ai--ml-engineering-nl) (55)
+  - [Data science](#data-science-uk) (39)
+- [Netherlands](#-netherlands) (68)
+  - [AI & ML engineering](#ai--ml-engineering-nl) (54)
   - [Forward-deployed engineering](#forward-deployed-engineering-nl) (13)
   - [Data science](#data-science-nl) (1)
 - [How this list is made](#how-this-list-is-made)
@@ -28,35 +28,35 @@ Search, filter by city and role, and get a free weekly email of new roles at **[
 
 ## Which AI companies sponsor visas in the UK and the Netherlands?
 
-**87 companies with open AI, ML or data roles today are on an official sponsor register**: 77 on the UK Home Office register of licensed sponsors and 17 on the Dutch IND register of recognised sponsors. The most open roles are at Mistral AI (44), Amazon (43), Faculty (39), Anthropic (19) and Databricks (17).
+**83 companies with open AI, ML or data roles today are on an official sponsor register**: 74 on the UK Home Office register of licensed sponsors and 16 on the Dutch IND register of recognised sponsors. The most open roles are at Mistral AI (45), Amazon (44), Faculty (39), Databricks (18) and Anthropic (17).
 
 The table gives the legal entity each one is registered under, which is often not the brand name. Being on a register means the company *can* sponsor a visa; the last columns show how many of its postings mention sponsorship, and what pay they state.
 
 | Company | Open roles | Registered as | Postings mentioning sponsorship | Stated pay |
 |---|---|---|---|---|
-| [Mistral AI](https://aiexpatjobs.com/employers/mistral-ai/) | 44 | 🇬🇧 Mistral AI UK Limited · 🇳🇱 Mistral AI NL B.V. | 1 |  |
-| [Amazon](https://aiexpatjobs.com/employers/amazon/) | 43 | 🇬🇧 Amazon UK Services Ltd · 🇳🇱 Amazon Development Center (Netherlands) B.V. |  |  |
+| [Mistral AI](https://aiexpatjobs.com/employers/mistral-ai/) | 45 | 🇬🇧 Mistral AI UK Limited · 🇳🇱 Mistral AI NL B.V. | 1 |  |
+| [Amazon](https://aiexpatjobs.com/employers/amazon/) | 44 | 🇬🇧 Amazon UK Services Ltd · 🇳🇱 Amazon Development Center (Netherlands) B.V. |  |  |
 | [Faculty](https://aiexpatjobs.com/employers/faculty/) | 39 | 🇬🇧 Faculty Science Limited |  |  |
-| [Anthropic](https://aiexpatjobs.com/employers/anthropic/) | 19 | 🇬🇧 Anthropic Limited | 24 | £150k–£640k |
-| [Databricks](https://aiexpatjobs.com/employers/databricks/) | 17 | 🇬🇧 Databricks UK Limited · 🇳🇱 Databricks |  |  |
-| [OpenAI](https://aiexpatjobs.com/employers/openai/) | 15 | 🇬🇧 OpenAI UK Ltd |  |  |
+| [Databricks](https://aiexpatjobs.com/employers/databricks/) | 18 | 🇬🇧 Databricks UK Limited · 🇳🇱 Databricks |  |  |
+| [Anthropic](https://aiexpatjobs.com/employers/anthropic/) | 17 | 🇬🇧 Anthropic Limited | 22 | £150k–£640k |
+| [OpenAI](https://aiexpatjobs.com/employers/openai/) | 14 | 🇬🇧 OpenAI UK Ltd |  |  |
 | [Wayve](https://aiexpatjobs.com/employers/wayve/) | 14 | 🇬🇧 Wayve Technologies Ltd | 6 |  |
+| [Palantir](https://aiexpatjobs.com/employers/palantir/) | 13 | 🇬🇧 Palantir Technologies UK Limited |  |  |
 | [ASOS](https://aiexpatjobs.com/employers/asos/) | 12 | 🇬🇧 ASOS.com |  |  |
-| [Palantir](https://aiexpatjobs.com/employers/palantir/) | 12 | 🇬🇧 Palantir Technologies UK Limited |  |  |
 | [Nebius](https://aiexpatjobs.com/employers/nebius/) | 11 | 🇬🇧 Nebius UK Ltd · 🇳🇱 Nebius B.V. |  |  |
 | [Deliveroo](https://aiexpatjobs.com/employers/deliveroo/) | 10 | 🇬🇧 Roofoods Ltd t/a Deliveroo |  |  |
 | [Monzo](https://aiexpatjobs.com/employers/monzo/) | 9 | 🇬🇧 Monzo Bank Ltd | 8 | £79k–£176k |
 | [Helsing](https://aiexpatjobs.com/employers/helsing/) | 8 | 🇬🇧 Helsing Limited |  |  |
-| [Intercom](https://aiexpatjobs.com/employers/intercom/) | 8 | 🇬🇧 Intercom Software UK Limited |  |  |
 | [Isomorphic Labs](https://aiexpatjobs.com/employers/isomorphic-labs/) | 8 | 🇬🇧 Isomorphic Labs Limited |  |  |
 | [Jane Street](https://aiexpatjobs.com/employers/jane-street/) | 8 | 🇬🇧 Jane Street Europe Limited |  |  |
-| [Wise](https://aiexpatjobs.com/employers/wise/) | 8 | 🇬🇧 Wise Payments Limited |  | £135k–£182k |
+| [Intercom](https://aiexpatjobs.com/employers/intercom/) | 7 | 🇬🇧 Intercom Software UK Limited |  |  |
 | [Perplexity](https://aiexpatjobs.com/employers/perplexity/) | 7 | 🇬🇧 Perplexity AI Ltd |  |  |
 | [Cohere](https://aiexpatjobs.com/employers/cohere/) | 6 | 🇬🇧 Cohere UK Ltd |  |  |
 | [Hudson River Trading](https://aiexpatjobs.com/employers/hudson-river-trading/) | 6 | 🇬🇧 Hudson River Trading Europe Ltd. |  |  |
 | [Prosus](https://aiexpatjobs.com/employers/prosus/) | 6 | 🇳🇱 Prosus N.V. |  |  |
 | [Qube Research & Technologies](https://aiexpatjobs.com/employers/qube-research-and-technologies/) | 6 | 🇬🇧 Qube Research & Technologies Limited |  |  |
 | [Relation Therapeutics](https://aiexpatjobs.com/employers/relation-therapeutics/) | 6 | 🇬🇧 Relation Therapeutics Limited |  |  |
+| [Wise](https://aiexpatjobs.com/employers/wise/) | 6 | 🇬🇧 Wise Payments Limited |  | £135k–£182k |
 | [Lovable](https://aiexpatjobs.com/employers/lovable/) | 5 | 🇬🇧 Lovable Labs UK Limited |  |  |
 | [PhysicsX](https://aiexpatjobs.com/employers/physicsx/) | 5 | 🇬🇧 PhysicsX Limited |  |  |
 | [TomTom](https://aiexpatjobs.com/employers/tomtom/) | 5 | 🇳🇱 TomTom International B.V. |  |  |
@@ -100,14 +100,11 @@ The table gives the legal entity each one is registered under, which is often no
 | [Electric Twin](https://aiexpatjobs.com/employers/electric-twin/) | 1 | 🇬🇧 Electric Twin Ltd |  |  |
 | [Figma](https://aiexpatjobs.com/employers/figma/) | 1 | 🇬🇧 Figma UK Limited |  |  |
 | [Flexport](https://aiexpatjobs.com/employers/flexport/) | 1 | 🇳🇱 Flexport International B.V. |  |  |
-| [Flow Traders](https://aiexpatjobs.com/employers/flow-traders/) | 1 | 🇳🇱 Flow Traders Amsterdam Services B.V. |  |  |
 | [Fractile](https://aiexpatjobs.com/employers/fractile/) | 1 | 🇬🇧 Fractile Ltd |  |  |
 | [GitLab](https://aiexpatjobs.com/employers/gitlab/) | 1 | 🇳🇱 GitLab B.V. |  |  |
 | [GoCardless](https://aiexpatjobs.com/employers/gocardless/) | 1 | 🇬🇧 GoCardless Limited |  | £99k–£149k |
 | [Granola](https://aiexpatjobs.com/employers/granola/) | 1 | 🇬🇧 Granola Labs |  | £100k–£130k |
 | [Heidi Health](https://aiexpatjobs.com/employers/heidi-health/) | 1 | 🇬🇧 Heidi Health Ltd |  |  |
-| [Inherent](https://aiexpatjobs.com/employers/inherent/) | 1 | 🇬🇧 Inherent Laboratories Ltd |  |  |
-| [Jump Trading](https://aiexpatjobs.com/employers/jump-trading/) | 1 | 🇬🇧 Jump Trading International Limited |  |  |
 | [Legora](https://aiexpatjobs.com/employers/legora/) | 1 | 🇬🇧 Judilica UK Ltd t/a Legora |  |  |
 | [Neuphonic](https://aiexpatjobs.com/employers/neuphonic/) | 1 | 🇬🇧 Neuphonic Limited |  |  |
 | [NICE](https://aiexpatjobs.com/employers/nice/) | 1 | 🇬🇧 Nice UK Ltd |  |  |
@@ -118,7 +115,6 @@ The table gives the legal entity each one is registered under, which is often no
 | [Snyk](https://aiexpatjobs.com/employers/snyk/) | 1 | 🇬🇧 Snyk Limited |  |  |
 | [Solve Intelligence](https://aiexpatjobs.com/employers/solve-intelligence/) | 1 | 🇬🇧 Solve Intelligence Limited | 1 |  |
 | [Squarepoint](https://aiexpatjobs.com/employers/squarepoint/) | 1 | 🇬🇧 Squarepoint Capital LLP |  |  |
-| [Stripe](https://aiexpatjobs.com/employers/stripe/) | 1 | 🇬🇧 Stripe Payments UK Ltd |  |  |
 | [Tessl](https://aiexpatjobs.com/employers/tessl/) | 1 | 🇬🇧 Tessl AI Limited |  |  |
 | [Vercel](https://aiexpatjobs.com/employers/vercel/) | 1 | 🇬🇧 Vercel UK Limited |  |  |
 
@@ -126,19 +122,20 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 
 ## 🇬🇧 United Kingdom
 
-406 roles. Register checked 11 Dec 2026.
+401 roles. Register checked 14 Dec 2026.
 
 ### AI & ML engineering (UK)
 
 | Company | Role | Location | Pay | Notes | Added | |
 |---|---|---|---|---|---|---|
+| **Mistral AI** | [Research Engineer - Cybersecurity (RL Environments)](https://aiexpatjobs.com/jobs/430e7263f1db/) | London |  | 🆕 ✈️ | 15 Dec | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/818ab64d-6d6d-4e3e-9f6c-cc50ffd3e76c) |
+| **Palantir** | [Full Stack Software Engineer - Sovereign AI Platform](https://aiexpatjobs.com/jobs/5c294f73567f/) | London |  | 🆕 ✈️ | 15 Dec | [Apply ↗](https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878) |
 | **OpenAI** | [Applied AI Architect, Cyber](https://aiexpatjobs.com/jobs/63bf2bebbbee/) | London · Munich |  | 🆕 ✈️ | 14 Dec | [Apply ↗](https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae) |
 | **Anthropic** | [Manager, Applied AI Engineer Specialists](https://aiexpatjobs.com/jobs/d8c72844f125/) | London | £255k–£325k | 🆕 🛂 | 12 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5390774008) |
 | **Man Group** | [AI Transformation Lead](https://aiexpatjobs.com/jobs/f75eef518bf5/) | London |  | 🆕 | 12 Dec | [Apply ↗](https://job-boards.eu.greenhouse.io/mangroup/jobs/5027661101) |
 | **Nebius** | [Senior Software Developer: Inference Infrastructure (Token Factory)](https://aiexpatjobs.com/jobs/5476228c0467/) | London · Remote (UK) · Amsterdam · Remote (NL) · Berlin |  | 🆕 | 12 Dec | [Apply ↗](https://careers.nebius.com/?gh_jid=5076691101) |
 | **Prolific** | [AI Research Engineer](https://aiexpatjobs.com/jobs/20bf4a4a2f91/) | Remote (UK) |  | 🆕 | 12 Dec | [Apply ↗](https://job-boards.eu.greenhouse.io/prolific/jobs/4580702101) |
-| **Anthropic** | [Security Architect, Applied AI](https://aiexpatjobs.com/jobs/deaf98021bcb/) | London | £190k–£230k | 🆕 🛂 | 11 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5507184008) |
-| **Isomorphic Labs** | [Senior Technical Program Manager [AI Research], London](https://aiexpatjobs.com/jobs/faf5e55d5d9d/) | London |  | 🆕 | 11 Dec | [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004) |
+| **Isomorphic Labs** | [Senior Technical Program Manager (AI Research), London](https://aiexpatjobs.com/jobs/faf5e55d5d9d/) | London |  | 🆕 | 11 Dec | [Apply ↗](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6282440004) |
 | **Mistral AI** | [AI Scientist, Safety - Paris/London](https://aiexpatjobs.com/jobs/b19145211806/) | London |  | 🆕 🛂 ✈️ | 10 Dec | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24) |
 | **Wise** | [Lead Data Scientist - ML Research Lab](https://aiexpatjobs.com/jobs/1adb887f63e7/) | London |  | 🆕 | 10 Dec | [Apply ↗](https://jobs.smartrecruiters.com/wise/744000166291229) |
 | **Apollo Research** | [Research Scientist/Engineer, AI Monitoring](https://aiexpatjobs.com/jobs/d6f95dd90341/) | London | £136k–£258k | 🆕 🛂 ✈️ | 8 Dec | [Apply ↗](https://jobs.lever.co/apolloresearch/1f25075a-e4e3-4975-a970-0869fe70b909) |
@@ -146,10 +143,10 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Mistral AI** | [AI Scientist - Physics Models (Internship, Masters or Phd)](https://aiexpatjobs.com/jobs/0e23c81fb73f/) | London · Amsterdam · Munich |  | 🆕 ✈️ | 8 Dec | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) |
 | **Perplexity** | [Applied AI Architect, Perplexity Computer (London)](https://aiexpatjobs.com/jobs/01c6335622b9/) | London |  | 🆕 | 8 Dec | [Apply ↗](https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81) |
 | **Wayve** | [Research Scientist Intern - Reward Models & Reinforcement Learning](https://aiexpatjobs.com/jobs/cb2f3f533a72/) | London |  | 🆕 🛂 ✈️ | 8 Dec | [Apply ↗](https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc) |
-| **Amazon** | [Senior Applied AI Engineer/Scientist – Semantic AI, Central Reliability Maintenance Engineering](https://aiexpatjobs.com/jobs/15902f1ed47a/) | London |  | 🆕 | 7 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10621897/senior-applied-ai-engineer-scientist-semantic-ai-central-reliability-maintenance-engineering) |
-| **Amazon** | [Sr. Software Dev Engineer, AI Security](https://aiexpatjobs.com/jobs/8add6bb4334c/) | London |  | 🆕 | 7 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10622559/sr-software-dev-engineer-ai-security) |
-| **Anthropic** | [Applied AI Architect, Beneficial Deployments (Global Education)](https://aiexpatjobs.com/jobs/d2c3191ba8ee/) | London | £165k–£190k | 🆕 🛂 | 7 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5502942008) |
-| **Relation Therapeutics** | [Research Engineer](https://aiexpatjobs.com/jobs/23e279b01c6f/) | London |  | 🆕 | 7 Dec | [Apply ↗](https://jobs.ashbyhq.com/relationrx/b874ac39-cfa5-4d07-b6b2-64a0da74c2d3) |
+| **Amazon** | [Senior Applied AI Engineer/Scientist – Semantic AI, Central Reliability Maintenance Engineering](https://aiexpatjobs.com/jobs/15902f1ed47a/) | London |  |  | 7 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10621897/senior-applied-ai-engineer-scientist-semantic-ai-central-reliability-maintenance-engineering) |
+| **Amazon** | [Sr. Software Dev Engineer, AI Security](https://aiexpatjobs.com/jobs/8add6bb4334c/) | London |  |  | 7 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10622559/sr-software-dev-engineer-ai-security) |
+| **Anthropic** | [Applied AI Architect, Beneficial Deployments (Global Education)](https://aiexpatjobs.com/jobs/d2c3191ba8ee/) | London | £165k–£190k | 🛂 | 7 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5502942008) |
+| **Relation Therapeutics** | [Research Engineer](https://aiexpatjobs.com/jobs/23e279b01c6f/) | London |  |  | 7 Dec | [Apply ↗](https://jobs.ashbyhq.com/relationrx/b874ac39-cfa5-4d07-b6b2-64a0da74c2d3) |
 | **Relation Therapeutics** | [Senior Machine Learning Scientist, Reasoning Systems (Drug Discovery)](https://aiexpatjobs.com/jobs/f5d56df0c2cd/) | London |  |  | 5 Dec | [Apply ↗](https://jobs.ashbyhq.com/relationrx/c1f07127-5111-4dc8-a006-7378ef851497) |
 | **Anthropic** | [Applied AI Architect, Industries](https://aiexpatjobs.com/jobs/ce140b425010/) | London | £165k–£190k | 🛂 | 4 Dec | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5502013008) |
 | **ASOS** | [Applied Scientist (Machine Learning)](https://aiexpatjobs.com/jobs/62e575bf48d1/) | London |  |  | 4 Dec | [Apply ↗](https://jobs.smartrecruiters.com/asos/744000165280129) |
@@ -246,7 +243,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Helsing** | [AI Research Intern (PhD) – 3D Computer Vision](https://aiexpatjobs.com/jobs/e448be91946e/) | London · Berlin · Munich |  |  | 29 Oct | [Apply ↗](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) |
 | **Helsing** | [Deployed AI Engineer](https://aiexpatjobs.com/jobs/ae7bfcf80fcc/) | London · Berlin · Munich |  | ✈️ | 29 Oct | [Apply ↗](https://helsing.ai/jobs/4516967101?gh_jid=4516967101) |
 | **Helsing** | [Staff AI Research Engineer - ML Engineering](https://aiexpatjobs.com/jobs/0b3cf61cfe72/) | London · Berlin · Munich |  | ✈️ | 29 Oct | [Apply ↗](https://helsing.ai/jobs/4778869101?gh_jid=4778869101) |
-| **Inherent** | [Member of Technical Staff (Infrastructure Engineer, Training and Inference Systems)](https://aiexpatjobs.com/jobs/74a43340f12f/) | London |  |  | 29 Oct | [Apply ↗](https://jobs.ashbyhq.com/inherent/a5f6a788-677e-423f-9245-edb1a87f1125) |
 | **Mind Foundry** | [Senior Machine Learning Engineer - National Security (Gloucestershire)](https://aiexpatjobs.com/jobs/9431d0a4bbea/) | UK |  |  | 29 Oct | [Apply ↗](https://www.mindfoundry.ai/about-us/careers?gh_jid=7700035003) |
 | **Mind Foundry** | [Senior Machine Learning Engineer - National Security (London)](https://aiexpatjobs.com/jobs/09dd21d16156/) | London |  |  | 29 Oct | [Apply ↗](https://www.mindfoundry.ai/about-us/careers?gh_jid=7688020003) |
 | **Nevis** | [Applied AI Engineer](https://aiexpatjobs.com/jobs/f089aec86cf5/) | London |  |  | 29 Oct | [Apply ↗](https://jobs.ashbyhq.com/nevis/e8a87c99-83ef-48e7-bcee-aa85891f6fa7) |
@@ -283,7 +279,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Anthropic** | [Applied AI Architect, Partnerships](https://aiexpatjobs.com/jobs/93d4dc0dcab4/) | London | £150k–£190k | 🛂 | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5432583008) |
 | **Anthropic** | [Applied AI Architect, Startups](https://aiexpatjobs.com/jobs/e71d38d5c6a8/) | London | £165k–£190k | 🛂 | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5432573008) |
 | **Anthropic** | [Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)](https://aiexpatjobs.com/jobs/e33329633ae9/) | London | £225k–£255k | 🛂 | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5445760008) |
-| **Anthropic** | [Applied AI Engineer, Beneficial Deployments (Lab Automation)](https://aiexpatjobs.com/jobs/669c868818e3/) | London | £225k–£255k |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5440821008) |
 | **Anthropic** | [Applied AI Engineer, Startups](https://aiexpatjobs.com/jobs/c5fd5bd77bc8/) | London | £225k–£255k | 🛂 | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5432575008) |
 | **Anthropic** | [Research Engineer, Machine Learning (Reinforcement Learning)](https://aiexpatjobs.com/jobs/9c7583f62cde/) | London | £260k–£630k | 🛂 | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5115935008) |
 | **Anthropic** | [Research Engineer, Machine Learning (RL Velocity)](https://aiexpatjobs.com/jobs/c45fdee26eca/) | London | £370k–£630k | 🛂 | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5198074008) |
@@ -332,7 +327,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Hudson River Trading** | [Research Engineer](https://aiexpatjobs.com/jobs/2f787b413355/) | London |  |  | 1 Oct | [Apply ↗](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7583922) |
 | **Intercom** | [Principal Machine Learning Scientist](https://aiexpatjobs.com/jobs/196d5e8a0154/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/7271914) |
 | **Intercom** | [Principal Product Engineer, AI](https://aiexpatjobs.com/jobs/4a1f87e589a7/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/7393955) |
-| **Intercom** | [Senior GTM Engineer (Applied AI)](https://aiexpatjobs.com/jobs/1efef30ba4ee/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/7749323) |
 | **Intercom** | [Staff AI Infrastructure Engineer](https://aiexpatjobs.com/jobs/ae490d18554e/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/7824137) |
 | **Intercom** | [Staff Machine Learning Scientist](https://aiexpatjobs.com/jobs/cb3493ea0e59/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/7271603) |
 | **Intercom** | [Staff Product Engineer, AI](https://aiexpatjobs.com/jobs/0437bbee9e37/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/6276021) |
@@ -347,7 +341,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Jane Street** | [Machine Learning Researcher](https://aiexpatjobs.com/jobs/8db23ef35f44/) | London |  |  | 1 Oct | [Apply ↗](https://www.janestreet.com/join-jane-street/apply/7246339002?gh_jid=7246339002) |
 | **Jane Street** | [Machine Learning Researcher](https://aiexpatjobs.com/jobs/97ab72e1cfdd/) | London |  |  | 1 Oct | [Apply ↗](https://www.janestreet.com/join-jane-street/apply/8576931002?gh_jid=8576931002) |
 | **Jane Street** | [Machine Learning Researcher](https://aiexpatjobs.com/jobs/01f99d76b5b6/) | London |  |  | 1 Oct | [Apply ↗](https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002) |
-| **Jump Trading** | [Research Scientist/Engineer \| Deep Learning](https://aiexpatjobs.com/jobs/0783e8c581bc/) | London |  |  | 1 Oct | [Apply ↗](https://www.jumptrading.com/hr/job?gh_jid=6032511) |
 | **Latent Labs** | [Machine Learning Scientist](https://aiexpatjobs.com/jobs/1bb91e5a0802/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/latentlabs/110a5e8d-bb5b-4148-a398-97f025feb53b) |
 | **Mistral AI** | [AI Scientist](https://aiexpatjobs.com/jobs/13e24baab708/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/efef411a-91fb-44b1-b01b-bd1275e9231c) |
 | **Mistral AI** | [AI Scientist - Domain Expert Crashworthiness](https://aiexpatjobs.com/jobs/e4e1c9b83ce3/) | London · Amsterdam · Munich · Berlin |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/bc659575-b7c2-406c-825b-fdd58c503594) |
@@ -378,7 +371,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Nebius** | [Staff Applied AI Researcher (Agentic Search)](https://aiexpatjobs.com/jobs/62331b2452af/) | London · Remote (UK) · Amsterdam · Remote (NL) |  |  | 1 Oct | [Apply ↗](https://careers.nebius.com/?gh_jid=4948471101) |
 | **OpenAI** | [Applied AI Architect, Education](https://aiexpatjobs.com/jobs/a9b2e4f460f8/) | London |  | ✈️ | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/openai/98bffd0e-05cf-4748-93f1-b115c84e37b4) |
 | **OpenAI** | [Applied AI Architect, Large Enterprise](https://aiexpatjobs.com/jobs/a6507ae6179a/) | London |  | ✈️ | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/openai/557dd2ec-db6c-49b1-a0aa-193007ebd5b6) |
-| **OpenAI** | [Applied AI Engineer, Government, International](https://aiexpatjobs.com/jobs/c50c8f87b9f7/) | London |  | ✈️ | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/openai/6c01266f-6ddb-42d1-a529-84736ae8587a) |
 | **OpenAI** | [Manager, Applied AI Architects](https://aiexpatjobs.com/jobs/6a4942fb098d/) | London |  | ✈️ | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/openai/f794c64d-bc5c-430b-b645-bff8c202b80e) |
 | **Paddle** | [Senior AI Engineer (GTM)](https://aiexpatjobs.com/jobs/0b3efef5b6ae/) | UK |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/paddle/e802f2b7-f0df-4354-a2a1-1c322e2706fd) |
 | **PhysicsX** | [Senior Machine Learning Engineer](https://aiexpatjobs.com/jobs/b801829c1f2c/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.eu.greenhouse.io/physicsx/jobs/4648881101) |
@@ -390,7 +382,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Speechmatics** | [Senior Machine Learning Engineer](https://aiexpatjobs.com/jobs/9e4050a3ac4e/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.eu.greenhouse.io/speechmatics/jobs/4996448101) |
 | **Speechmatics** | [Senior Machine Learning Engineer](https://aiexpatjobs.com/jobs/25d8a7ee0381/) | Cambridge |  |  | 1 Oct | [Apply ↗](https://job-boards.eu.greenhouse.io/speechmatics/jobs/4996455101) |
 | **Squarepoint** | [Junior Quant Researcher - ML Alpha Research](https://aiexpatjobs.com/jobs/1c187ebc13ce/) | London |  |  | 1 Oct | [Apply ↗](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) |
-| **Stripe** | [Solutions Architect, Metronome (AI Native)](https://aiexpatjobs.com/jobs/5a3ca5c32af9/) | London |  |  | 1 Oct | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8168813) |
 | **Trainline** | [Machine Learning Engineer](https://aiexpatjobs.com/jobs/f9a702e293e3/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/trainline/7c9c4568-4b40-4f55-b4f4-d186d9053203) |
 | **Trainline** | [Machine Learning Engineering Manager](https://aiexpatjobs.com/jobs/cc48151c82a4/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/trainline/d04664ab-90ea-4ed5-9581-3b655a142f3d) |
 | **Wayve** | [Applied Scientist/Machine Learning Engineer, Gaia](https://aiexpatjobs.com/jobs/b36f82a1eb2e/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/wayve/5d3baafc-4af6-47db-91a0-ee5cb2cf3e04) |
@@ -408,15 +399,17 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 
 | Company | Role | Location | Pay | Notes | Added | |
 |---|---|---|---|---|---|---|
+| **Amazon** | [Forward Deployed Engineer (Model Customization and Optimization), AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/c41ed359b7e9/) | London |  | 🆕 | 15 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10628617/forward-deployed-engineer-model-customization-and-optimization-aws-forward-deployed-engineering) |
+| **Databricks** | [Forward Deployed Engineer](https://aiexpatjobs.com/jobs/45bf85eebd9b/) | London |  | 🆕 | 15 Dec | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) |
 | **Amazon** | [Senior FDE Manager, AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/fa57261d1101/) | London |  | 🆕 | 11 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10626286/senior-fde-manager-aws-forward-deployed-engineering) |
 | **Writer** | [AI deployment engineer (UK)](https://aiexpatjobs.com/jobs/40cab6ab020b/) | London |  | 🆕 | 11 Dec | [Apply ↗](https://jobs.ashbyhq.com/WRITER/9e5b0483-90a0-46b0-b277-84af9e75a203) |
 | **Amazon** | [Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)](https://aiexpatjobs.com/jobs/cd4ca7b008f2/) | London |  | 🆕 | 10 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10602310/sr-product-manager-technical-aws-forward-deployed-engineering-fde) |
-| **Amazon** | [Principal Product Manager - Technical, AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/afb06d44bd04/) | London |  | 🆕 | 7 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10622240/principal-product-manager-technical-aws-forward-deployed-engineering) |
+| **Amazon** | [Principal Product Manager - Technical, AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/afb06d44bd04/) | London |  |  | 7 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10622240/principal-product-manager-technical-aws-forward-deployed-engineering) |
 | **Kong** | [Forward Deployed Engineer](https://aiexpatjobs.com/jobs/84e5df36e196/) | UK |  |  | 4 Dec | [Apply ↗](https://jobs.ashbyhq.com/kong/456324ef-164a-4698-be6d-d94ec1a90761) |
 | **Kong** | [Forward Deployed Engineer](https://aiexpatjobs.com/jobs/10d541419953/) | UK |  |  | 4 Dec | [Apply ↗](https://jobs.ashbyhq.com/kong/2762e9d3-738b-41ad-a84e-c1471a334b68) |
 | **Amazon** | [Sr Forward Deployed Engineer, AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/67a9668cf2e2/) | London |  |  | 3 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10619740/sr-forward-deployed-engineer-aws-forward-deployed-engineering) |
 | **Amazon** | [Sr Product Manager, Technical, AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/1a0cf097613a/) | London |  |  | 3 Dec | [Apply ↗](https://www.amazon.jobs/en/jobs/10619744/sr-product-manager-technical-aws-forward-deployed-engineering) |
-| **Intercom** | [Senior Forward Deployed Product Manager](https://aiexpatjobs.com/jobs/1ee5d42297ad/) | London |  |  | 3 Dec | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8437863) |
+| **Intercom** | [Staff Forward Deployed Product Manager](https://aiexpatjobs.com/jobs/1ee5d42297ad/) | London |  |  | 3 Dec | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8437863) |
 | **Mistral AI** | [Forward Deployed Engineer MLE](https://aiexpatjobs.com/jobs/e4c6fc051ef8/) | London |  | ✈️ | 2 Dec | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/1ac55397-7c38-4567-80dc-4b4bc31f4113) |
 | **Mistral AI** | [Senior Forward Deployed Engineer MLE](https://aiexpatjobs.com/jobs/b2d988dc6192/) | London |  | ✈️ | 2 Dec | [Apply ↗](https://jobs.ashbyhq.com/mistral.ai/ca89e0d5-ac39-4a53-991a-e29217bd0baa) |
 | **Amazon** | [Forward Deployed Engineer, AWS Forward Deployed Engineering](https://aiexpatjobs.com/jobs/933bed055859/) | London |  |  | 27 Nov | [Apply ↗](https://www.amazon.jobs/en/jobs/10615901/forward-deployed-engineer-aws-forward-deployed-engineering) |
@@ -522,7 +515,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Deliveroo** | [Senior Data Scientist - Experimentation](https://aiexpatjobs.com/jobs/6848615a94f5/) | London |  |  | 13 Nov | [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8220065) |
 | **Deliveroo** | [Senior Data Science Manager](https://aiexpatjobs.com/jobs/aadcad242224/) | London |  |  | 10 Nov | [Apply ↗](https://job-boards.greenhouse.io/deliveroo/jobs/8367228) |
 | **Faculty** | [Lead Data Scientist](https://aiexpatjobs.com/jobs/064109821062/) | London |  |  | 7 Nov | [Apply ↗](https://jobs.ashbyhq.com/faculty/156e729b-aba8-4301-bb6a-2f4de3f8be61) |
-| **Wise** | [Lead Data Scientist - Treasury Liquidity](https://aiexpatjobs.com/jobs/5178cbc567b8/) | London |  |  | 3 Nov | [Apply ↗](https://jobs.smartrecruiters.com/wise/744000159403619) |
 | **Faculty** | [Lead Data Scientist](https://aiexpatjobs.com/jobs/bacb52cbcb20/) | London |  |  | 30 Oct | [Apply ↗](https://jobs.ashbyhq.com/faculty/a3cebc63-07df-426b-8156-4526481f488c) |
 | **Faculty** | [Senior Data Scientist](https://aiexpatjobs.com/jobs/1c8865893e34/) | London |  |  | 30 Oct | [Apply ↗](https://jobs.ashbyhq.com/faculty/e6e788ad-706d-433e-8a33-356f90fcff31) |
 | **Legora** | [Senior Data Scientist - Product](https://aiexpatjobs.com/jobs/504598653e12/) | London |  |  | 29 Oct | [Apply ↗](https://jobs.ashbyhq.com/legora/3f351429-5b70-467c-99bc-b47b4e23c554) |
@@ -552,11 +544,10 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Qube Research & Technologies** | [Data Scientist - Macro](https://aiexpatjobs.com/jobs/a738272914ce/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8894692002) |
 | **Qube Research & Technologies** | [Data Scientist - Market Data](https://aiexpatjobs.com/jobs/356a1489e108/) | London |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8551885002) |
 | **Trainline** | [Senior Data Scientist](https://aiexpatjobs.com/jobs/8809d6944132/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.ashbyhq.com/trainline/f1181e4f-8df4-41f6-a1d6-2ca1fd620ab7) |
-| **Wise** | [Senior Data Science Lead - AML Risk](https://aiexpatjobs.com/jobs/d6f1f67eaaaf/) | London |  |  | 1 Oct | [Apply ↗](https://jobs.smartrecruiters.com/wise/744000152657629) |
 
 ## 🇳🇱 Netherlands
 
-69 roles. Register checked 1 Dec 2026.
+68 roles. Register checked 1 Dec 2026.
 
 ### AI & ML engineering (NL)
 
@@ -597,7 +588,6 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 | **Catawiki** | [Senior Manager – Data Engineering & Machine Learning](https://aiexpatjobs.com/jobs/a6dcf343e279/) | Amsterdam |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/catawiki/jobs/8288546) |
 | **Databricks** | [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://aiexpatjobs.com/jobs/3788393da26b/) | Amsterdam |  |  | 1 Oct | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002) |
 | **Flexport** | [Staff Applied AI Engineer, Autonomous Supply Chains](https://aiexpatjobs.com/jobs/c0ef26ca94c3/) | Amsterdam |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/flexport/jobs/7311883) |
-| **Flow Traders** | [AI Engineering Manager](https://aiexpatjobs.com/jobs/d5c9e2d12eec/) | Amsterdam |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/flowtraders/jobs/8258529) |
 | **GitLab** | [Staff Solutions Architect, AI Subject Matter Expert](https://aiexpatjobs.com/jobs/983d6e19ab90/) | Remote (NL) · Germany |  |  | 1 Oct | [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8860196002) |
 | **IMC Trading** | [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://aiexpatjobs.com/jobs/963084e807e7/) | Amsterdam |  |  | 1 Oct | [Apply ↗](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) |
 | **IMC Trading** | [Machine Learning Engineer](https://aiexpatjobs.com/jobs/f3dddd110a31/) | Amsterdam |  |  | 1 Oct | [Apply ↗](https://job-boards.eu.greenhouse.io/imc/jobs/4567047101) |
@@ -647,7 +637,7 @@ Every company's register entry, check date and open roles: [aiexpatjobs.com/empl
 1. Every morning, roles are read from about 150 AI employers' own job boards (Greenhouse, Ashby, Lever and others). Only AI, ML, forward-deployed and data roles in the UK and the Netherlands are kept.
 2. Each employer is matched to the UK and Dutch sponsor registers by its legal entity name. Matches are reviewed by hand, because brand names rarely match legal names.
 3. An AI model reads each posting for stated pay and for sponsorship and relocation mentions. A role is left out for saying it can't sponsor only when that sentence is found in the posting. These notes can still be wrong, so always check the posting.
-4. A GitHub Action rebuilds this README from [aiexpatjobs.com/data/jobs.json](https://aiexpatjobs.com/data/jobs.json) every day. This version is from 14 December 2026.
+4. A GitHub Action rebuilds this README from [aiexpatjobs.com/data/jobs.json](https://aiexpatjobs.com/data/jobs.json) every day. This version is from 15 December 2026.
 
 Big employers on Workday or their own careers sites (for example Booking.com and ASML) aren't covered yet.
 
